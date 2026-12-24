@@ -1,0 +1,7 @@
+node_modules/
+out/
+in/
+.claude/
+package-lock.json
+__pycache__/
+entries.txt
