@@ -1,0 +1,13 @@
+{
+  "name": "sep2epub",
+  "version": "1.0.0",
+  "description": "Convert Stanford Encyclopedia of Philosophy entries to EPUB 3 with native MathML/SVG math",
+  "license": "MIT",
+  "scripts": {
+    "build": "esbuild tex2math.js --bundle --platform=node --target=node18 --outfile=tex2math.bundle.js"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.1",
+    "mathjax-full": "^3.2.1"
+  }
+}
